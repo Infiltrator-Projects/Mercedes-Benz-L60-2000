@@ -1,0 +1,396 @@
+{
+  "pack": "L60-2000",
+  "id": "900002000",
+  "repo": "Mercedes-Benz-L60-2000",
+  "vehicles": {
+    "l60_lo2000_box_truck": {
+      "name": "Mercedes-Benz Lo 2000 (L 60) - Box Truck",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz Lo 2000 (L 60) - Box Truck\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 65",
+        "$MOVEMENT_POWER_KW 40",
+        "$MOVEMENT_EMPTY_WEIGHT 2.430",
+        "$AVAILABLE 1932 1936",
+        "$COUNTRY 39003",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_COVERED",
+        "$RESOURCE_CAPACITY 2",
+        "$LODDISTANCE1 155",
+        "$LOD1 lod1.nmf"
+      ],
+      "count": 1,
+      "speed": 65.0,
+      "siren": false,
+      "paint": [
+        3
+      ]
+    },
+    "l60_lo2000_bus": {
+      "name": "Mercedes-Benz Lo 2000 (L 60) - Bus",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz Lo 2000 (L 60) - Bus\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 65",
+        "$MOVEMENT_POWER_KW 40",
+        "$MOVEMENT_EMPTY_WEIGHT 3.100",
+        "$AVAILABLE 1932 1936",
+        "$COUNTRY 39003",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$RESOURCE_CAPACITY 20",
+        "$LODDISTANCE1 155",
+        "$LOD1 lod1.nmf"
+      ],
+      "count": 1,
+      "speed": 65.0,
+      "siren": false,
+      "paint": [
+        3
+      ]
+    },
+    "l60_lo2000_flatbed": {
+      "name": "Mercedes-Benz Lo 2000 (L 60) - Flatbed",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz Lo 2000 (L 60) - Flatbed\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 65",
+        "$MOVEMENT_POWER_KW 40",
+        "$MOVEMENT_EMPTY_WEIGHT 2.030",
+        "$AVAILABLE 1932 1936",
+        "$COUNTRY 39003",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_OPEN",
+        "$RESOURCE_CAPACITY 2",
+        "$CARGOVEHICLE_VISUALIZATION",
+        "min -0.9140 1.0469 0.4770",
+        "max 0.9140 1.0469 -3.0510",
+        "$LODDISTANCE1 155",
+        "$LOD1 lod1.nmf"
+      ],
+      "count": 1,
+      "speed": 65.0,
+      "siren": false,
+      "paint": [
+        4
+      ]
+    },
+    "l60_los2000_fire_engine": {
+      "name": "Mercedes-Benz LoS 2000 (L 60) - Fire Engine",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz LoS 2000 (L 60) - Fire Engine\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 60",
+        "$MOVEMENT_POWER_KW 40",
+        "$MOVEMENT_EMPTY_WEIGHT 3.350",
+        "$AVAILABLE 1935 1936",
+        "$COUNTRY 39003",
+        "$SKILL_FIRETRUCK 10",
+        "$LODDISTANCE1 155",
+        "$LOD1 lod1.nmf"
+      ],
+      "count": 1,
+      "speed": 60.0,
+      "siren": true,
+      "paint": [
+        0
+      ]
+    },
+    "l60_lod2000_ladder": {
+      "name": "Mercedes-Benz LoD 2000 (L 60) - Turntable Ladder",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz LoD 2000 (L 60) - Turntable Ladder\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 60",
+        "$MOVEMENT_POWER_KW 40",
+        "$MOVEMENT_EMPTY_WEIGHT 3.350",
+        "$AVAILABLE 1932 1936",
+        "$COUNTRY 39003",
+        "$SKILL_FIRETRUCK 10",
+        "$LODDISTANCE1 155",
+        "$LOD1 lod1.nmf"
+      ],
+      "count": 1,
+      "speed": 60.0,
+      "siren": true,
+      "paint": [
+        0
+      ]
+    },
+    "l60_l2000_box_truck_1937_44kw": {
+      "name": "Mercedes-Benz L 2000 (L 60) - Box Truck [44 kW, 1937-1937]",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz L 2000 (L 60) - Box Truck [44 kW, 1937-1937]\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 65",
+        "$MOVEMENT_POWER_KW 44",
+        "$MOVEMENT_EMPTY_WEIGHT 2.520",
+        "$AVAILABLE 1937 1937",
+        "$COUNTRY 39003",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_COVERED",
+        "$RESOURCE_CAPACITY 2",
+        "$LODDISTANCE1 155",
+        "$LOD1 lod1.nmf"
+      ],
+      "count": 1,
+      "speed": 65.0,
+      "siren": false,
+      "paint": [
+        3
+      ]
+    },
+    "l60_l2000_flatbed_1937_44kw": {
+      "name": "Mercedes-Benz L 2000 (L 60) - Flatbed [44 kW, 1937-1937]",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz L 2000 (L 60) - Flatbed [44 kW, 1937-1937]\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 65",
+        "$MOVEMENT_POWER_KW 44",
+        "$MOVEMENT_EMPTY_WEIGHT 2.120",
+        "$AVAILABLE 1937 1937",
+        "$COUNTRY 39003",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_OPEN",
+        "$RESOURCE_CAPACITY 2",
+        "$CARGOVEHICLE_VISUALIZATION",
+        "min -0.9140 1.0469 0.3745",
+        "max 0.9140 1.0469 -2.9485",
+        "$LODDISTANCE1 155",
+        "$LOD1 lod1.nmf"
+      ],
+      "count": 1,
+      "speed": 65.0,
+      "siren": false,
+      "paint": [
+        4
+      ]
+    },
+    "l60_l2000_box_truck_1937_51kw": {
+      "name": "Mercedes-Benz L 2000 (L 60) - Box Truck [51 kW, 1937-1937]",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz L 2000 (L 60) - Box Truck [51 kW, 1937-1937]\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 68",
+        "$MOVEMENT_POWER_KW 51",
+        "$MOVEMENT_EMPTY_WEIGHT 2.520",
+        "$AVAILABLE 1937 1937",
+        "$COUNTRY 39003",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_COVERED",
+        "$RESOURCE_CAPACITY 2",
+        "$LODDISTANCE1 155",
+        "$LOD1 lod1.nmf"
+      ],
+      "count": 1,
+      "speed": 68.0,
+      "siren": false,
+      "paint": [
+        3
+      ]
+    },
+    "l60_l2000_flatbed_1937_51kw": {
+      "name": "Mercedes-Benz L 2000 (L 60) - Flatbed [51 kW, 1937-1937]",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz L 2000 (L 60) - Flatbed [51 kW, 1937-1937]\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 68",
+        "$MOVEMENT_POWER_KW 51",
+        "$MOVEMENT_EMPTY_WEIGHT 2.120",
+        "$AVAILABLE 1937 1937",
+        "$COUNTRY 39003",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_OPEN",
+        "$RESOURCE_CAPACITY 2",
+        "$CARGOVEHICLE_VISUALIZATION",
+        "min -0.9140 1.0469 0.3745",
+        "max 0.9140 1.0469 -2.9485",
+        "$LODDISTANCE1 155",
+        "$LOD1 lod1.nmf"
+      ],
+      "count": 1,
+      "speed": 68.0,
+      "siren": false,
+      "paint": [
+        4
+      ]
+    },
+    "l60_l2000_box_truck_1938_44kw": {
+      "name": "Mercedes-Benz L 2000 (L 60) - Box Truck [44 kW, 1938-1940]",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz L 2000 (L 60) - Box Truck [44 kW, 1938-1940]\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 65",
+        "$MOVEMENT_POWER_KW 44",
+        "$MOVEMENT_EMPTY_WEIGHT 2.520",
+        "$AVAILABLE 1938 1940",
+        "$COUNTRY 39003",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_COVERED",
+        "$RESOURCE_CAPACITY 2",
+        "$LODDISTANCE1 155",
+        "$LOD1 lod1.nmf"
+      ],
+      "count": 1,
+      "speed": 65.0,
+      "siren": false,
+      "paint": [
+        3
+      ]
+    },
+    "l60_l2000_flatbed_1938_44kw": {
+      "name": "Mercedes-Benz L 2000 (L 60) - Flatbed [44 kW, 1938-1940]",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz L 2000 (L 60) - Flatbed [44 kW, 1938-1940]\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 65",
+        "$MOVEMENT_POWER_KW 44",
+        "$MOVEMENT_EMPTY_WEIGHT 2.120",
+        "$AVAILABLE 1938 1940",
+        "$COUNTRY 39003",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_OPEN",
+        "$RESOURCE_CAPACITY 2",
+        "$CARGOVEHICLE_VISUALIZATION",
+        "min -0.9140 1.0469 0.2955",
+        "max 0.9140 1.0469 -2.9485",
+        "$LODDISTANCE1 155",
+        "$LOD1 lod1.nmf"
+      ],
+      "count": 1,
+      "speed": 65.0,
+      "siren": false,
+      "paint": [
+        4
+      ]
+    },
+    "l60_l2000_box_truck_1938_51kw": {
+      "name": "Mercedes-Benz L 2000 (L 60) - Box Truck [51 kW, 1938-1940]",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz L 2000 (L 60) - Box Truck [51 kW, 1938-1940]\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 68",
+        "$MOVEMENT_POWER_KW 51",
+        "$MOVEMENT_EMPTY_WEIGHT 2.520",
+        "$AVAILABLE 1938 1940",
+        "$COUNTRY 39003",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_COVERED",
+        "$RESOURCE_CAPACITY 2",
+        "$LODDISTANCE1 155",
+        "$LOD1 lod1.nmf"
+      ],
+      "count": 1,
+      "speed": 68.0,
+      "siren": false,
+      "paint": [
+        3
+      ]
+    },
+    "l60_l2000_flatbed_1938_51kw": {
+      "name": "Mercedes-Benz L 2000 (L 60) - Flatbed [51 kW, 1938-1940]",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz L 2000 (L 60) - Flatbed [51 kW, 1938-1940]\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 68",
+        "$MOVEMENT_POWER_KW 51",
+        "$MOVEMENT_EMPTY_WEIGHT 2.120",
+        "$AVAILABLE 1938 1940",
+        "$COUNTRY 39003",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_OPEN",
+        "$RESOURCE_CAPACITY 2",
+        "$CARGOVEHICLE_VISUALIZATION",
+        "min -0.9140 1.0469 0.2955",
+        "max 0.9140 1.0469 -2.9485",
+        "$LODDISTANCE1 155",
+        "$LOD1 lod1.nmf"
+      ],
+      "count": 1,
+      "speed": 68.0,
+      "siren": false,
+      "paint": [
+        4
+      ]
+    },
+    "l60_ls2000_fire_engine": {
+      "name": "Mercedes-Benz LS 2000 (L 60) - Fire Engine",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz LS 2000 (L 60) - Fire Engine\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 60",
+        "$MOVEMENT_POWER_KW 44",
+        "$MOVEMENT_EMPTY_WEIGHT 3.350",
+        "$AVAILABLE 1937 1940",
+        "$COUNTRY 39003",
+        "$SKILL_FIRETRUCK 10",
+        "$LODDISTANCE1 155",
+        "$LOD1 lod1.nmf"
+      ],
+      "count": 1,
+      "speed": 60.0,
+      "siren": true,
+      "paint": [
+        0
+      ]
+    },
+    "l60_o2000_bus_44kw": {
+      "name": "Mercedes-Benz O 2000 (L 60) - Bus [44 kW]",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz O 2000 (L 60) - Bus [44 kW]\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 65",
+        "$MOVEMENT_POWER_KW 44",
+        "$MOVEMENT_EMPTY_WEIGHT 3.200",
+        "$AVAILABLE 1937 1940",
+        "$COUNTRY 39003",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$RESOURCE_CAPACITY 20",
+        "$LODDISTANCE1 155",
+        "$LOD1 lod1.nmf"
+      ],
+      "count": 1,
+      "speed": 65.0,
+      "siren": false,
+      "paint": [
+        3
+      ]
+    },
+    "l60_o2000_bus_51kw": {
+      "name": "Mercedes-Benz O 2000 (L 60) - Bus [51 kW]",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz O 2000 (L 60) - Bus [51 kW]\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 70",
+        "$MOVEMENT_POWER_KW 51",
+        "$MOVEMENT_EMPTY_WEIGHT 3.200",
+        "$AVAILABLE 1937 1940",
+        "$COUNTRY 39003",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$RESOURCE_CAPACITY 20",
+        "$LODDISTANCE1 155",
+        "$LOD1 lod1.nmf"
+      ],
+      "count": 1,
+      "speed": 70.0,
+      "siren": false,
+      "paint": [
+        3
+      ]
+    }
+  },
+  "tags": [
+    "0",
+    "3",
+    "4"
+  ],
+  "title": "Mercedes-Benz L 60 · 2000",
+  "note": "Pre-war bonneted chassis with separate mudguards, upright radiators and running boards. The passenger, freight and emergency bodies share the cab construction and chassis fittings.",
+  "gears": 4,
+  "rpm": 20
+}
