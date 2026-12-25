@@ -4,6 +4,14 @@
 
 ![Mercedes-Benz L 60 · 2000](previewimage.png)
 
+## History
+
+At the Geneva Motor Show in 1932, Mercedes-Benz offered a diesel engine in a class of delivery lorry still dominated by petrol power. The **Lo 2000** could carry two tonnes and reach 65 km/h, fast enough to earn the German description *Schnelllastwagen*, or express lorry.
+
+Buyers could order either the M 60 petrol engine or the OM 59 diesel. Both were four-cylinder units rated at 55 PS. For a carrier covering the same route every day, that made fuel consumption and running costs particularly easy to compare.
+
+The chassis was almost flat, with only a slight rise over the rear axle. Its low frame reduced the height to which a delivery crew had to lift goods and made it equally useful for a passenger body with a low entrance step. This shared approach to lorry and bus construction explains the unusual mixture of vehicles in the L 60 family.
+
 ## Installation
 
 1. [Download 900002000.zip](https://github.com/Infiltrator-Projects/Mercedes-Benz-L60-2000/raw/refs/heads/main/production/900002000.zip).
