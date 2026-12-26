@@ -1,0 +1,50 @@
+{
+  "kind": "truck",
+  "map": {
+    "l60_lo2000_box_truck": "l2000",
+    "l60_lo2000_bus": "l2000",
+    "l60_lo2000_flatbed": "l2000",
+    "l60_los2000_fire_engine": "l2000",
+    "l60_lod2000_ladder": "l2000",
+    "l60_l2000_box_truck_1937_44kw": "l2000",
+    "l60_l2000_flatbed_1937_44kw": "l2000",
+    "l60_l2000_box_truck_1937_51kw": "l2000",
+    "l60_l2000_flatbed_1937_51kw": "l2000",
+    "l60_l2000_box_truck_1938_44kw": "l2000",
+    "l60_l2000_flatbed_1938_44kw": "l2000",
+    "l60_l2000_box_truck_1938_51kw": "l2000",
+    "l60_l2000_flatbed_1938_51kw": "l2000",
+    "l60_ls2000_fire_engine": "l2000",
+    "l60_o2000_bus_44kw": "l2000",
+    "l60_o2000_bus_51kw": "l2000"
+  },
+  "profiles": {
+    "l2000": {
+      "side": [
+        99,
+        82,
+        44,
+        82,
+        48,
+        60,
+        76,
+        59,
+        80,
+        43,
+        94,
+        41,
+        117,
+        43,
+        121,
+        60,
+        194,
+        61,
+        197,
+        81
+      ],
+      "references": [
+        "https://auto.vercity.ru/gallery/automobiles/mercedes_benz/1932/mercedes_benz_lo_2000_pritschenwagen_prototyp/"
+      ]
+    }
+  }
+}

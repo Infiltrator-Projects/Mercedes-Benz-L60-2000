@@ -14,8 +14,8 @@ The chassis was almost flat, with only a slight rise over the rear axle. Its low
 
 ## Installation
 
-1. [Download 900002000.zip](https://github.com/Infiltrator-Projects/Mercedes-Benz-L60-2000/raw/refs/heads/main/production/900002000.zip).
-2. Extract the ZIP into `SovietRepublic/media_soviet/workshop_wip/`.
+1. [Download 900002000.tar.xz](https://github.com/Infiltrator-Projects/Mercedes-Benz-L60-2000/raw/refs/heads/main/production/900002000.tar.xz).
+2. Extract the archive into `SovietRepublic/media_soviet/workshop_wip/`.
 3. Check that the file is at `workshop_wip/900002000/workshopconfig.ini`.
 
 ## Vehicles
